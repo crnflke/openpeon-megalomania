@@ -1,0 +1,87 @@
+{
+  "cesp_version": "1.0",
+  "name": "megalomania-peon-ping",
+  "display_name": "Mega-Lo-Mania Pack",
+  "version": "1.0.0",
+  "description": "Mega-Lo-Mania audio alerts from Megadrive version",
+  "author": {
+    "name": "Andrew Shuttlewood",
+    "github": "crnflke"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/weve-advanced-a-tech-level.mp3", "label": "We've advanced a tech level" }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        { "file": "sounds/caesar-si-si-why-not.mp3", "label": "Caesar: Si, si, why not?" },
+        { "file": "sounds/madcap-you-got-it-buster.mp3", "label": "Madcap: You got it, buster!" },
+        { "file": "sounds/oberon-ill-think-about-it.mp3", "label": "Oberon: I'll think about it" },
+        { "file": "sounds/scarlet-all-right-why-not.mp3", "label": "Scarlet: All right, why not?" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/production-runs-completed.mp3", "label": "Production runs completed" },
+        { "file": "sounds/the-design-is-finished.mp3", "label": "The design is finished" },
+        { "file": "sounds/the-design-is-ready.mp3", "label": "The design is ready" },
+        { "file": "sounds/ergonomically-terrific.mp3", "label": "Ergonomically terrific" },
+        { "file": "sounds/pukka-design.mp3", "label": "Pukka design" },
+        { "file": "sounds/weve-conquered-the-sector.mp3", "label": "We've conquered the sector" },
+        { "file": "sounds/weve-nuked-them.mp3", "label": "We've nuked them!" },
+        { "file": "sounds/weve-won.mp3", "label": "We've won!" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/factory-been-destroyed.mp3", "label": "Factory's been destroyed!" },
+        { "file": "sounds/the-labs-been-destroyed.mp3", "label": "The lab's been destroyed!" },
+        { "file": "sounds/the-mines-destroyed.mp3", "label": "The mine's destroyed!" },
+        { "file": "sounds/the-sector-has-been-destroyed.mp3", "label": "The sector has been destroyed!" },
+        { "file": "sounds/tower-critical.mp3", "label": "Tower critical!" },
+        { "file": "sounds/weve-been-nuked.mp3", "label": "We've been nuked!" },
+        { "file": "sounds/caesar-no-it-is-not-gonna-work.mp3", "label": "Caesar: No, it is not gonna work" },
+        { "file": "sounds/madcap-no-way.mp3", "label": "Madcap: No way" },
+        { "file": "sounds/oberon-no-i-dont-think-so.mp3", "label": "Oberon: No, I don't think so" },
+        { "file": "sounds/scarlet-hah-no.mp3", "label": "Scarlet: Hah, no" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/putting-you-on-hold.mp3", "label": "Putting you on hold" },
+        { "file": "sounds/caesar-you-wanna-come-on-my-side.mp3", "label": "Caesar: You wanna come on my side?" },
+        { "file": "sounds/madcap-do-you-wanna-come-on-my-side.mp3", "label": "Madcap: Do you wanna come on my side?" },
+        { "file": "sounds/oberon-do-you-want-to-come-on-my-team.mp3", "label": "Oberon: Do you want to come on my team?" },
+        { "file": "sounds/scarlet-will-you-join-me.mp3", "label": "Scarlet: Will you join me?" }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        { "file": "sounds/we-are-running-out-of-elements.mp3", "label": "We are running out of elements" }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        { "file": "sounds/caesar-laughing.mp3", "label": "Caesar laughing" },
+        { "file": "sounds/madcap-laughing.mp3", "label": "Madcap laughing" },
+        { "file": "sounds/scarlet-hah-pathetic.mp3", "label": "Scarlet: Hah, pathetic!" }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        { "file": "sounds/its-all-over.mp3", "label": "It's all over" }
+      ]
+    },
+    "task.progress": {
+      "sounds": [
+        { "file": "sounds/oberon-mmmm.mp3", "label": "Oberon: Mmmm..." },
+	{ "file": "sounds/missileid.mp3", "label": "Missile Travelling" },
+	{ "file": "sounds/spit2.mp3", "label": "Spitfire flying" }
+      ]
+    }
+  }
+}
